@@ -1,6 +1,6 @@
 There is no actual Wiki so far, just for the time until a release there will be available an (occasionally updated) compiled version of the manual to make it easier to have a look at the package (compiling the manual has *additional* requirements to simply using the package).
 
-[TODO: Insert PDF](files/luatemplates.pdf)
+[TODO: Insert PDF](Home/files/luatemplates.pdf)
 
 [Manual](https://github.com/uliska/luatemplates/wiki/luatemplates.pdf)
 
